@@ -1,0 +1,6 @@
+{
+  "name": "Wizard Phone Finance & Device Management Platform",
+  "description": "Smart Phone Financing, Installment Payments, and Compliant Android Device Management for Retailers and Customers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

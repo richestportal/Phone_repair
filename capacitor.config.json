@@ -1,0 +1,9 @@
+{
+  "appId": "com.wizardfinance.mdm",
+  "appName": "Wizard Finance MDM",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
